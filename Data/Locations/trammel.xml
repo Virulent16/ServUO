@@ -273,6 +273,9 @@
 				<child name="Center" x="5730" y="3208" z="-4" />
 				<child name="Docks" x="5825" y="3256" z="2" />
 			</parent>
+			<parent name="Sea Market">
+				<child name="Center" x="4548" y="2315" z="-2" />
+			</parent>
 		</parent>
 	</parent>
 </places>

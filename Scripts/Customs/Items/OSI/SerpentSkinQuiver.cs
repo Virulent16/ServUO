@@ -1,0 +1,82 @@
+using System;
+
+namespace Server.Items
+{
+    public class SerpentSkinQuiver : BaseQuiver
+    {
+        public override bool IsArtifact { get { return true; } }
+
+        [Constructable]
+        public SerpentSkinQuiver() : base(0x2B02)
+        {
+            Name = "Serpent Skin Quiver";
+            Hue = 1267;
+            Weight = 8.0;
+            LootType = LootType.Blessed;
+
+            DamageIncrease = 10;
+            Capacity = 500;
+            WeightReduction = 50;
+            LowerAmmoCost = 50;
+
+            SkillBonuses.SetValues(0, SkillName.Anatomy, 5.0);
+            Attributes.Luck = 125;
+            Attributes.WeaponSpeed = 5;
+            Attributes.WeaponDamage = 10;
+        }
+
+        public SerpentSkinQuiver(Serial serial)
+            : base(serial)
+        {
+        }
+
+        public override void Serialize(GenericWriter writer)
+        {
+            base.Serialize(writer);
+            writer.Write(0);
+        }
+
+        public override void Deserialize(GenericReader reader)
+        {
+            base.Deserialize(reader);
+            reader.ReadInt();
+        }
+    }
+
+    public class GargishSerpentSkinWingArmor : GargishLeatherWingArmor
+    {
+        public override bool IsArtifact { get { return true; } }
+
+        [Constructable]
+        public GargishSerpentSkinWingArmor()
+        {
+            Name = "Gargish Serpent Skin Wing Armor";
+            Hue = 1267;
+
+            SkillBonuses.SetValues(0, SkillName.Anatomy, 5.0);
+            Attributes.Luck = 125;
+            Attributes.WeaponSpeed = 5;
+            Attributes.WeaponDamage = 10;
+        }
+
+        public GargishSerpentSkinWingArmor(Serial serial)
+            : base(serial)
+        {
+        }
+
+        public override int InitMinHits { get { return 255; } }
+        public override int InitMaxHits { get { return 255; } }
+
+        public override void Serialize(GenericWriter writer)
+        {
+            base.Serialize(writer);
+            writer.Write(0);
+        }
+
+        public override void Deserialize(GenericReader reader)
+        {
+            base.Deserialize(reader);
+            reader.ReadInt();
+        }
+    }
+}

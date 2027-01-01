@@ -19,7 +19,6 @@ namespace Server.Items
             Attributes.BonusMana = 8;
             Attributes.AttackChance = 5;
             Attributes.DefendChance = 5;
-            Attributes.WeaponDamage = 25;
             Attributes.LowerManaCost = 8;
         }
 
@@ -39,14 +38,12 @@ namespace Server.Items
         public override void Serialize(GenericWriter writer)
         {
             base.Serialize(writer);
-
             writer.Write(0); // version
         }
 
         public override void Deserialize(GenericReader reader)
         {
             base.Deserialize(reader);
-
             int version = reader.ReadInt();
         }
     }
@@ -68,7 +65,6 @@ namespace Server.Items
             Attributes.BonusMana = 8;
             Attributes.AttackChance = 5;
             Attributes.DefendChance = 5;
-            Attributes.WeaponDamage = 25;
             Attributes.LowerManaCost = 8;
         }
 
@@ -88,14 +84,12 @@ namespace Server.Items
         public override void Serialize(GenericWriter writer)
         {
             base.Serialize(writer);
-
             writer.Write(0); // version
         }
 
         public override void Deserialize(GenericReader reader)
         {
             base.Deserialize(reader);
-
             int version = reader.ReadInt();
         }
     }

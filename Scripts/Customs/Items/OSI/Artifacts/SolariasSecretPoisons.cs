@@ -15,12 +15,6 @@ namespace Server.Items
 
             SkillBonuses.SetValues(0, SkillName.Ninjitsu, 10.0);
             Attributes.AttackChance = 10;
-            Attributes.CastSpeed = 2;
-            Attributes.LowerRegCost = 10;
-            Attributes.WeaponDamage = 25;
-            Attributes.SpellDamage = 15;
-            Attributes.BonusMana = 8;
-            Attributes.BonusStam = 8;
 
             MaxHitPoints = 255;
             HitPoints = 255;
@@ -57,12 +51,6 @@ namespace Server.Items
 
             SkillBonuses.SetValues(0, SkillName.Ninjitsu, 10.0);
             Attributes.AttackChance = 10;
-            Attributes.CastSpeed = 2;
-            Attributes.LowerRegCost = 10;
-            Attributes.WeaponDamage = 25;
-            Attributes.SpellDamage = 15;
-            Attributes.BonusMana = 8;
-            Attributes.BonusStam = 8;
         }
 
         public GargishSolariasSecretPoisons(Serial serial)

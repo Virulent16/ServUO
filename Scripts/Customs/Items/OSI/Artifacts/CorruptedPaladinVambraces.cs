@@ -20,7 +20,6 @@ namespace Server.Items
             Attributes.RegenStam = 4;
             Attributes.RegenMana = 4;
             Attributes.LowerManaCost = 8;
-            Attributes.LowerRegCost = 15;
         }
 
         public CorruptedPaladinVambraces(Serial serial)
@@ -67,7 +66,6 @@ namespace Server.Items
             Attributes.RegenStam = 4;
             Attributes.RegenMana = 4;
             Attributes.LowerManaCost = 8;
-            Attributes.LowerRegCost = 15;
         }
 
         public GargishCorruptedPaladinVambraces(Serial serial)

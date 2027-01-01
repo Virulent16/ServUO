@@ -19,9 +19,8 @@ namespace Server.Items
 
             Attributes.BonusStr = 5;
             Attributes.BonusHits = 3;
-            Attributes.AttackChance = 10;
-            Attributes.WeaponSpeed = 10;
-            SAAbsorptionAttributes.EaterDamage = 10;
+            Attributes.AttackChance = 5;
+            Attributes.WeaponSpeed = 5;
 
             MaxHitPoints = 255;
             HitPoints = 255;
@@ -59,9 +58,8 @@ namespace Server.Items
 
             Attributes.BonusStr = 5;
             Attributes.BonusHits = 3;
-            Attributes.AttackChance = 10;
-            Attributes.WeaponSpeed = 10;
-            SAAbsorptionAttributes.EaterDamage = 10;
+            Attributes.AttackChance = 5;
+            Attributes.WeaponSpeed = 5;
 
             StrRequirement = 10;
 

@@ -18,7 +18,7 @@ namespace Server.Items
             Name = "Sentinel's Mempo";
             Hue = 1157;
 
-            SkillBonuses.SetValues(0, GetRandomSentinelSkill(), 15.0);
+            //SkillBonuses.SetValues(0, GetRandomSentinelSkill(), 15.0);
             Attributes.BonusStr = 4;
             Attributes.BonusDex = 4;
             Attributes.BonusHits = 8;
@@ -68,7 +68,7 @@ namespace Server.Items
             Name = "Sentinel's Necklace";
             Hue = 1157;
 
-            SkillBonuses.SetValues(0, SentinelsMempo.GetRandomSentinelSkill(), 15.0);
+            //SkillBonuses.SetValues(0, SentinelsMempo.GetRandomSentinelSkill(), 15.0);
             Attributes.BonusStr = 4;
             Attributes.BonusDex = 4;
             Attributes.BonusHits = 8;

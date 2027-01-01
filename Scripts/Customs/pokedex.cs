@@ -2,7 +2,7 @@ using System;
 
 namespace Server.Items
 {
-    public class Pokedex : BaseEquippableItem
+    public class Pokedex : Item
     {
         [Constructable]
         public Pokedex() : base(46381) // Hex equivalent: 0xB52D

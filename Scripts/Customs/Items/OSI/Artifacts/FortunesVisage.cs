@@ -32,7 +32,7 @@ namespace Server.Items
             Attributes.AttackChance = 5;
             Attributes.DefendChance = 5;
 
-            SkillBonuses.SetValues(0, BalronBoneArmor.GetRandomHumanCombatSkill(), 15.0);
+            //SkillBonuses.SetValues(0, BalronBoneArmor.GetRandomHumanCombatSkill(), 15.0);
 
             ArmorAttributes.MageArmor = 1;
 
